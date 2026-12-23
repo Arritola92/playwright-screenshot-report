@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "mode": "local-demo",
+  "created_at": "2026-12-23T02:44:56.559Z",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "lifecycle": {
+    "browser_disconnected": true,
+    "session_stop": "not_applicable"
+  },
+  "pages": [
+    {
+      "url": "http://127.0.0.1:60748/start",
+      "selector": "main",
+      "title": "Acorn Notes — Getting started",
+      "status": "captured",
+      "http_status": 200,
+      "full_page": "screenshots/01-full.png",
+      "element": "screenshots/01-element.png",
+      "error_kind": null,
+      "finished_at": "2026-12-23T02:44:59.315Z"
+    },
+    {
+      "url": "http://127.0.0.1:60748/export",
+      "selector": ".example",
+      "title": "Acorn Notes — Exporting",
+      "status": "captured",
+      "http_status": 200,
+      "full_page": "screenshots/02-full.png",
+      "element": "screenshots/02-element.png",
+      "error_kind": null,
+      "finished_at": "2026-12-23T02:44:59.565Z"
+    },
+    {
+      "url": "http://127.0.0.1:60748/missing",
+      "selector": null,
+      "title": null,
+      "status": "failed",
+      "http_status": 404,
+      "full_page": null,
+      "element": null,
+      "error_kind": "page_http_error",
+      "finished_at": "2026-12-23T02:44:59.649Z"
+    }
+  ],
+  "finished_at": "2026-12-23T02:44:59.703Z"
+}
